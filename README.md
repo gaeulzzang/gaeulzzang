@@ -1,15 +1,11 @@
 <div align="center">
 
-![LEE GAEUL](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:047857,100:10B981&height=230&section=header&text=LEE%20GAEUL&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Frontend%20Engineer%20%C2%B7%20Web%20Components%20%C2%B7%20AI%20Workflow&descSize=18&descAlignY=57)
+![LEE GAEUL](https://capsule-render.vercel.app/api?type=waving&color=0:F472B6,50:F9A8D4,100:F472B6&height=230&section=header&text=LEE%20GAEUL&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Frontend%20Engineer&descSize=18&descAlignY=57)
 
 ### 기술을 연결해 사용자와 조직의 문제를 해결하는 프론트엔드 개발자입니다.
 
 커머스부터 B2B, 뉴스 미디어까지 다양한 도메인의 서비스를 경험했습니다.  
 사용자와 운영자의 업무를 이해하고, 문제를 정의하는 것부터 구현과 현장 적용까지 이어갑니다.
-
-[![Velog](https://img.shields.io/badge/TECH_BLOG-VELOG-047857?style=for-the-badge&logo=velog&logoColor=white)](https://velog.io/@gaeulzzang/posts)
-[![GitHub](https://img.shields.io/badge/GITHUB-GAEULZZANG-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gaeulzzang)
-[![Email](https://img.shields.io/badge/CONTACT-EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gaeulzzang@gmail.com)
 
 </div>
 
@@ -126,6 +122,6 @@
 
 <br/>
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:10B981,50:047857,100:0F172A&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:F472B6,50:F9A8D4,100:F472B6&height=120&section=footer)
 
 </div>
