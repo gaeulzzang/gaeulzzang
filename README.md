@@ -1,5 +1,3 @@
-# LEE GAEUL
-
 <div align="center">
 
 ![LEE GAEUL](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:047857,100:10B981&height=230&section=header&text=LEE%20GAEUL&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Frontend%20Engineer%20%C2%B7%20Web%20Components%20%C2%B7%20AI%20Workflow&descSize=18&descAlignY=57)
