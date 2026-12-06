@@ -2,26 +2,48 @@
 
 ![LEE GAEUL](https://capsule-render.vercel.app/api?type=waving&color=0:F472B6,50:F9A8D4,100:F472B6&height=230&section=header&text=LEE%20GAEUL&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Frontend%20Engineer&descSize=18&descAlignY=57)
 
-### 기술을 연결해 사용자와 조직의 문제를 해결하는 프론트엔드 개발자입니다.
+### 웹과 앱 서비스를 경험하며 사용자 경험에 몰입해온 이가을입니다.
 
-커머스부터 B2B, 뉴스 미디어까지 다양한 도메인의 서비스를 경험했습니다.  
-사용자와 운영자의 업무를 이해하고, 문제를 정의하는 것부터 구현과 현장 적용까지 이어갑니다.
+B2C, B2B, 백오피스를 개발하며 사용자와 운영자의 관점을 함께 고려해왔습니다.<br/>
+주어진 기능을 구현하는 데 그치지 않고, 문제의 원인을 파악하고 개선해 서비스를 발전시키는 과정에서 보람을 느낍니다.<br/>
+사용자에게는 신뢰를, 운영자에게는 효율적인 업무 환경을 제공하는 개발자가 되겠습니다.
 
 </div>
 
 <br/>
 
-## Experience
+## Works
 
-| Period | Organization | Role |
-|:--|:--|:--|
-| 2026.03 — Present | **한국일보** | 프론트엔드 개발자 |
-| 2025.09 — 2025.12 | **푼타컴퍼니** | 프론트엔드 인턴 |
-| 2021.03 — 2026.02 | **숙명여자대학교** | 소프트웨어학부 컴퓨터과학과 수석 졸업 · GPA 4.46 / 4.5 |
+**한국일보** · 2026.03 ~ Present
+- AX Engineer, AX팀 · 2026.12 ~ Present
+- Frontend Engineer, 프론트개발팀 · 2026.03 ~ 2026.11
+
+**푼타컴퍼니** · 2025.09 ~ 2025.12
+- Frontend Intern, 개발파트 (ICT 학점연계 프로젝트 인턴십)
 
 <br/>
 
-## Featured Work
+## Education
+
+**숙명여자대학교** · 2021.03 ~ 2026.02
+- 소프트웨어학부 컴퓨터과학과 수석 졸업 · GPA 4.46 / 4.5
+
+<br/>
+
+## Community
+
+| Period | Activity |
+|:--|:--|
+| 2025.03 ~ 2025.08 | **UMC 8기** Web Challenger · 연합동아리 |
+| 2024.09 ~ 2025.05 | **GDGoC Sookmyung** Android Core Member |
+| 2024.03 ~ 2025.02 | **SOLUX 29기** · 교내 중앙동아리 |
+| 2024.03 ~ 2024.07 | **NOW SOPT 34기** Android YB · 연합동아리 |
+| 2023.09 ~ 2024.07 | **DACOS 2기** · 교내 데이터분석학부 동아리 |
+| 2021.03 ~ 2022.12 | **APPS** · 교내 게임·앱 개발 학회 |
+
+<br/>
+
+## Projects
 
 <table>
   <tr>
@@ -74,7 +96,7 @@
 
 <br/>
 
-## Tech Stack
+## Stacks
 
 <div align="center">
 
@@ -117,22 +139,27 @@
 
 ## Awards
 
-- 「개방형 클라우드 플랫폼(K-PaaS) 기반 서비스 개발·아이디어 공모전」 서비스 개발 부문 대상 (과학기술정보통신부장관상)
-- UMC 8기 데모데이 대상
-- 숙명여대 SW중심대학사업단 연합해커톤 대상
-- 34기 NOW SOPT SOPTKATHON 대상 · APPJAM 우수상
-- 숙명여대 제23회 TOPCIT 정기평가 특별상
+| Award | Competition |
+|:--|:--|
+| **대상** | 개방형 클라우드 플랫폼(K-PaaS) 기반 서비스 개발·아이디어 공모전 · 서비스 개발 |
+| **대상** | UMC 8기 데모데이 |
+| **대상** | 숙명여대 SW중심대학사업단 연합해커톤 |
+| **대상** | 34기 NOW SOPT SOPTKATHON |
+| **우수상** | 34기 NOW SOPT APPJAM |
+| **우수상** | 숙명여대 SMWU 1기 해커톤 |
+| **특별상** | 숙명여대 제23회 TOPCIT 정기평가 |
 
 <br/>
 
 ## Certificates
 
-| Date | Certificate | Issuer |
-|:--|:--|:--|
-| 2025.05 | **TOPCIT** 수준 4 (722점) | 과학기술정보통신부 · IITP |
-| 2024.12 | **정보처리기사** | 한국산업인력공단 |
-| 2024.12 | **OPIc** AL (Advanced Low) | ACTFL |
-| 2024.04 | **SQLD** (SQL 개발자) | 한국데이터산업진흥원 |
+| Certificate | Issuer |
+|:--|:--|
+| **TOPCIT** 수준 4 (722점) | 과학기술정보통신부 · IITP |
+| **정보처리기사** | 한국산업인력공단 |
+| **SQLD** (SQL 개발자) | 한국데이터산업진흥원 |
+| **OPIc** AL | ACTFL |
+| **TOEIC** 950 | YBM |
 
 <div align="center">
 
