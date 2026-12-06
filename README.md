@@ -37,7 +37,7 @@ B2C, B2B, 백오피스를 개발하며 사용자와 운영자의 관점을 함�
 | 2025.03 ~ 2025.08 | **UMC 8기** Web Challenger · 연합동아리 |
 | 2024.09 ~ 2025.05 | **GDGoC Sookmyung** Android Core Member |
 | 2024.03 ~ 2025.02 | **SOLUX 29기** · 교내 중앙동아리 |
-| 2024.03 ~ 2024.07 | **NOW SOPT 34기** Android YB · 연합동아리 |
+| 2024.03 ~ 2024.07 | **SOPT 34기** Android YB · 연합동아리 |
 | 2023.09 ~ 2024.07 | **DACOS 2기** · 교내 데이터분석학부 동아리 |
 | 2021.03 ~ 2022.12 | **APPS** · 교내 게임·앱 개발 학회 |
 
@@ -72,9 +72,9 @@ B2C, B2B, 백오피스를 개발하며 사용자와 운영자의 관점을 함�
     </td>
     <td width="50%" valign="top">
       <h3>UniVoice</h3>
-      <p><b>NOW SOPT 34기</b> · 학생회 공지 앱</p>
+      <p><b>SOPT 34기</b> · 학생회 공지 앱</p>
       <p>여러 채널에 흩어진 대학 학생회 공지를 한곳에서 확인할 수 있는 Android 앱</p>
-      <p>🏆 34기 NOW SOPT APPJAM <b>우수상</b></p>
+      <p>🏆 SOPT 34기 APPJAM <b>우수상</b></p>
       <p><code>Android</code> <code>Kotlin</code></p>
     </td>
   </tr>
